@@ -1,0 +1,7 @@
+[
+  {"name": "Keyboard", "price": 1500},
+  {"name": "Mouse", "price": 700},
+  {"name": "Monitor", "price": 8000},
+  {"name": "Headphones", "price": 2500},
+  {"name": "USB Cable", "price": 200}
+]
